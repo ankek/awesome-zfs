@@ -120,6 +120,7 @@ Meanwhile it also support [other RAID types](https://github.com/ankek/awesome-zf
 ### 🛣️ Beginner Guides
 
 - :cupid: [ZFS 101](https://arstechnica.com/information-technology/2020/05/zfs-101-understanding-zfs-storage-and-performance/)
+- [5 ZFS myths to go away](https://www.howtogeek.com/i-use-zfs-in-my-homelab-and-i-wish-these-5-myths-would-go-away/)
 - [OpenZFS Topology FAQ: What’s a zpool? What’s a vdev?](https://discourse.practicalzfs.com/t/openzfs-topology-faq-whats-a-zpool-whats-a-vdev/17)
 - [ZFS Guide for starters and advanced users](https://forum.level1techs.com/t/zfs-guide-for-starters-and-advanced-users-concepts-pool-config-tuning-troubleshooting/196035)
 - [What is ZFS? Why are People Crazy About it?](https://itsfoss.com/what-is-zfs/)

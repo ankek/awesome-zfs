@@ -156,6 +156,7 @@ Meanwhile it also support [other RAID types](https://github.com/ankek/awesome-zf
 ### ZFS Data Protection
 
 - [How OpenZFS Provides Data Integrity Where Other File Systems Don’t](https://www.truenas.com/blog/data-integrity-openzfs/)
+- [Recovering a deleted file on ZFS: .zfs/snapshot, zfs diff, clone before rollback, zpool import -T rewind](https://www.save-my-disk.com/en/blog/recover-files-linux-ext4-btrfs-2026#zfs-the-snapshot-first-philosophy)
 
 ### ZFS Encryption
 
